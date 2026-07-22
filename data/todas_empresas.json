@@ -1,0 +1,806 @@
+[
+  {
+    "ticker": "ASML",
+    "nome": "ASML Holding N.V.",
+    "setor": "Tecnologia",
+    "pais": "Holanda"
+  },
+  {
+    "ticker": "ABT",
+    "nome": "Abbott Laboratories",
+    "setor": "Saúde",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "ACN",
+    "nome": "Accenture plc",
+    "setor": "Consultoria",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "ADBE",
+    "nome": "Adobe Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "AMD",
+    "nome": "Advanced Micro Devices",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "AIR",
+    "nome": "Airbus SE",
+    "setor": "Aeroespacial",
+    "pais": "França"
+  },
+  {
+    "ticker": "BABA",
+    "nome": "Alibaba Group Holding Ltd.",
+    "setor": "Varejo",
+    "pais": "China"
+  },
+  {
+    "ticker": "GOOGL",
+    "nome": "Alphabet Inc. (Google)",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "AMZN",
+    "nome": "Amazon.com Inc.",
+    "setor": "Varejo",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "ABEV3",
+    "nome": "Ambev S.A.",
+    "setor": "Bebidas",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "AAPL",
+    "nome": "Apple Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "AZN",
+    "nome": "AstraZeneca plc",
+    "setor": "Saúde",
+    "pais": "Reino Unido"
+  },
+  {
+    "ticker": "B3SA3",
+    "nome": "B3 S.A.",
+    "setor": "Finanças",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "BBSE3",
+    "nome": "BB Seguridade",
+    "setor": "Finanças",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "BMW",
+    "nome": "BMW AG",
+    "setor": "Automotivo",
+    "pais": "Alemanha"
+  },
+  {
+    "ticker": "BP",
+    "nome": "BP plc",
+    "setor": "Energia",
+    "pais": "Reino Unido"
+  },
+  {
+    "ticker": "BRFS3",
+    "nome": "BRF S.A.",
+    "setor": "Alimentos",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "BIDU",
+    "nome": "Baidu Inc.",
+    "setor": "Tecnologia",
+    "pais": "China"
+  },
+  {
+    "ticker": "BBDC4",
+    "nome": "Banco Bradesco",
+    "setor": "Finanças",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "BBAS3",
+    "nome": "Banco do Brasil",
+    "setor": "Finanças",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "BAC",
+    "nome": "Bank of America Corp.",
+    "setor": "Finanças",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "BARC",
+    "nome": "Barclays plc",
+    "setor": "Finanças",
+    "pais": "Reino Unido"
+  },
+  {
+    "ticker": "SQ",
+    "nome": "Block Inc.",
+    "setor": "Finanças",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "BRAP4",
+    "nome": "Bradespar",
+    "setor": "Investimentos",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "BRKM5",
+    "nome": "Braskem S.A.",
+    "setor": "Química",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "AVGO",
+    "nome": "Broadcom Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "CCRO3",
+    "nome": "CCR S.A.",
+    "setor": "Infraestrutura",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CSNA3",
+    "nome": "CSN - Siderurgia",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CVCB3",
+    "nome": "CVC Brasil",
+    "setor": "Turismo",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CRFB3",
+    "nome": "Carrefour Brasil",
+    "setor": "Varejo",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CMIG4",
+    "nome": "Cemig",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CIEL3",
+    "nome": "Cielo S.A.",
+    "setor": "Finanças",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CSCO",
+    "nome": "Cisco Systems Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "KO",
+    "nome": "Coca-Cola Co.",
+    "setor": "Bebidas",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "COGN3",
+    "nome": "Cogna Educação",
+    "setor": "Educação",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CPLE6",
+    "nome": "Copel",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CSAN3",
+    "nome": "Cosan S.A.",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "COST",
+    "nome": "Costco Wholesale Corp.",
+    "setor": "Varejo",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "CYRE3",
+    "nome": "Cyrela",
+    "setor": "Construção",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "DBK",
+    "nome": "Deutsche Bank AG",
+    "setor": "Finanças",
+    "pais": "Alemanha"
+  },
+  {
+    "ticker": "DXCO3",
+    "nome": "Dexco",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "EZTC3",
+    "nome": "EZTEC",
+    "setor": "Construção",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "ECOR3",
+    "nome": "Ecorodovias",
+    "setor": "Infraestrutura",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "ELET3",
+    "nome": "Eletrobras",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "ELET6",
+    "nome": "Eletrobras",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "EMBR3",
+    "nome": "Embraer",
+    "setor": "Aeroespacial",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "ENBR3",
+    "nome": "Energisa",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "ENGI11",
+    "nome": "Energisa",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "EGIE3",
+    "nome": "Engie Brasil",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "EQTL3",
+    "nome": "Equatorial Energia",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "XOM",
+    "nome": "Exxon Mobil Corp.",
+    "setor": "Energia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "FLRY3",
+    "nome": "Fleury",
+    "setor": "Saúde",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "GSK",
+    "nome": "GSK plc",
+    "setor": "Saúde",
+    "pais": "Reino Unido"
+  },
+  {
+    "ticker": "GGBR4",
+    "nome": "Gerdau",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "GOAU4",
+    "nome": "Gerdau",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "HSBA",
+    "nome": "HSBC Holdings plc",
+    "setor": "Finanças",
+    "pais": "Reino Unido"
+  },
+  {
+    "ticker": "HAPV3",
+    "nome": "Hapvida",
+    "setor": "Saúde",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "HD",
+    "nome": "Home Depot Inc.",
+    "setor": "Varejo",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "HMC",
+    "nome": "Honda Motor Co.",
+    "setor": "Automotivo",
+    "pais": "Japão"
+  },
+  {
+    "ticker": "HYPE3",
+    "nome": "Hypera Pharma",
+    "setor": "Saúde",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "IRBR3",
+    "nome": "IRB Brasil",
+    "setor": "Finanças",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "IGTI11",
+    "nome": "Iguatemi",
+    "setor": "Imobiliário",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "INTC",
+    "nome": "Intel Corporation",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "IBM",
+    "nome": "International Business Machines",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "ITUB4",
+    "nome": "Itaú Unibanco",
+    "setor": "Finanças",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "ITSA4",
+    "nome": "Itaúsa",
+    "setor": "Investimentos",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "JBSS3",
+    "nome": "JBS S.A.",
+    "setor": "Alimentos",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "JD",
+    "nome": "JD.com Inc.",
+    "setor": "Varejo",
+    "pais": "China"
+  },
+  {
+    "ticker": "JPM",
+    "nome": "JPMorgan Chase & Co.",
+    "setor": "Finanças",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "JNJ",
+    "nome": "Johnson & Johnson",
+    "setor": "Saúde",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "KLBN11",
+    "nome": "Klabin",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "MC",
+    "nome": "LVMH",
+    "setor": "Vestuário",
+    "pais": "França"
+  },
+  {
+    "ticker": "OR",
+    "nome": "LVMH Moët Hennessy",
+    "setor": "Vestuário",
+    "pais": "França"
+  },
+  {
+    "ticker": "LCAM3",
+    "nome": "Localiza",
+    "setor": "Aluguel",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "RENT3",
+    "nome": "Localiza",
+    "setor": "Aluguel",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "LREN3",
+    "nome": "Lojas Renner",
+    "setor": "Varejo",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "MRVE3",
+    "nome": "MRV Engenharia",
+    "setor": "Construção",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "MGLU3",
+    "nome": "Magazine Luiza",
+    "setor": "Varejo",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "POMO4",
+    "nome": "Marcopolo",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "MA",
+    "nome": "Mastercard Inc.",
+    "setor": "Finanças",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "MBG",
+    "nome": "Mercedes-Benz Group",
+    "setor": "Automotivo",
+    "pais": "Alemanha"
+  },
+  {
+    "ticker": "META",
+    "nome": "Meta Platforms Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "MSFT",
+    "nome": "Microsoft Corporation",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "MUFG",
+    "nome": "Mitsubishi UFJ Financial",
+    "setor": "Finanças",
+    "pais": "Japão"
+  },
+  {
+    "ticker": "MULT3",
+    "nome": "Multiplan",
+    "setor": "Imobiliário",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "NVDA",
+    "nome": "NVIDIA Corporation",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "NTCO3",
+    "nome": "Natura Cosméticos",
+    "setor": "Cosméticos",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "NTES",
+    "nome": "NetEase Inc.",
+    "setor": "Tecnologia",
+    "pais": "China"
+  },
+  {
+    "ticker": "NFLX",
+    "nome": "Netflix Inc.",
+    "setor": "Entretenimento",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "NKE",
+    "nome": "Nike Inc.",
+    "setor": "Vestuário",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "ORCL",
+    "nome": "Oracle Corporation",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "PYPL",
+    "nome": "PayPal Holdings Inc.",
+    "setor": "Finanças",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "PRIO3",
+    "nome": "PetroRio",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "PETR4",
+    "nome": "Petrobras",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "PFE",
+    "nome": "Pfizer Inc.",
+    "setor": "Saúde",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "PDD",
+    "nome": "Pinduoduo Inc.",
+    "setor": "Varejo",
+    "pais": "China"
+  },
+  {
+    "ticker": "PG",
+    "nome": "Procter & Gamble Co.",
+    "setor": "Bens de consumo",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "PCAR3",
+    "nome": "Pão de Açúcar",
+    "setor": "Varejo",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "QCOM",
+    "nome": "Qualcomm Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "RADL3",
+    "nome": "Raia Drogasil",
+    "setor": "Saúde",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "RAIL3",
+    "nome": "Rumo Logística",
+    "setor": "Logística",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "SAP",
+    "nome": "SAP SE",
+    "setor": "Tecnologia",
+    "pais": "Alemanha"
+  },
+  {
+    "ticker": "SBSP3",
+    "nome": "Sabesp",
+    "setor": "Saneamento",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "CRM",
+    "nome": "Salesforce Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "SANB11",
+    "nome": "Santander Brasil",
+    "setor": "Finanças",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "SE",
+    "nome": "Sea Limited",
+    "setor": "Tecnologia",
+    "pais": "Singapura"
+  },
+  {
+    "ticker": "SHEL",
+    "nome": "Shell plc",
+    "setor": "Energia",
+    "pais": "Reino Unido"
+  },
+  {
+    "ticker": "SHOP",
+    "nome": "Shopify Inc.",
+    "setor": "Varejo",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "SNAP",
+    "nome": "Snap Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "SFTBY",
+    "nome": "SoftBank Group Corp.",
+    "setor": "Tecnologia",
+    "pais": "Japão"
+  },
+  {
+    "ticker": "SONY",
+    "nome": "Sony Group Corp.",
+    "setor": "Tecnologia",
+    "pais": "Japão"
+  },
+  {
+    "ticker": "SPOT",
+    "nome": "Spotify Technology S.A.",
+    "setor": "Entretenimento",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "SMFG",
+    "nome": "Sumitomo Mitsui Financial",
+    "setor": "Finanças",
+    "pais": "Japão"
+  },
+  {
+    "ticker": "SUZB3",
+    "nome": "Suzano",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "TIMS3",
+    "nome": "TIM Brasil",
+    "setor": "Telecomunicações",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "TAEE11",
+    "nome": "Taesa",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "VIVT3",
+    "nome": "Telefônica Brasil",
+    "setor": "Telecomunicações",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "TCEHY",
+    "nome": "Tencent Holdings Ltd.",
+    "setor": "Tecnologia",
+    "pais": "China"
+  },
+  {
+    "ticker": "TSLA",
+    "nome": "Tesla Inc.",
+    "setor": "Automotivo",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "TXN",
+    "nome": "Texas Instruments Inc.",
+    "setor": "Tecnologia",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "TMO",
+    "nome": "Thermo Fisher Scientific",
+    "setor": "Saúde",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "TOTS3",
+    "nome": "Totvs",
+    "setor": "Tecnologia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "TM",
+    "nome": "Toyota Motor Corp.",
+    "setor": "Automotivo",
+    "pais": "Japão"
+  },
+  {
+    "ticker": "UBER",
+    "nome": "Uber Technologies Inc.",
+    "setor": "Transporte",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "UGPA3",
+    "nome": "Ultrapar",
+    "setor": "Energia",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "USIM5",
+    "nome": "Usiminas",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "VALE3",
+    "nome": "Vale S.A.",
+    "setor": "Mineração",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "VVAR3",
+    "nome": "Via Varejo",
+    "setor": "Varejo",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "V",
+    "nome": "Visa Inc.",
+    "setor": "Finanças",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "VOW3",
+    "nome": "Volkswagen AG",
+    "setor": "Automotivo",
+    "pais": "Alemanha"
+  },
+  {
+    "ticker": "WEGE3",
+    "nome": "WEG S.A.",
+    "setor": "Indústria",
+    "pais": "Brasil"
+  },
+  {
+    "ticker": "WMT",
+    "nome": "Walmart Inc.",
+    "setor": "Varejo",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "DIS",
+    "nome": "Walt Disney Co.",
+    "setor": "Entretenimento",
+    "pais": "EUA"
+  },
+  {
+    "ticker": "YDUQ3",
+    "nome": "YDUQS Educação",
+    "setor": "Educação",
+    "pais": "Brasil"
+  }
+]

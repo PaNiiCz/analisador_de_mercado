@@ -1,0 +1,1583 @@
+{
+  "PETR4": {
+    "nome": "Petrobras",
+    "ticker": "PETR4",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Petrobras é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "VALE3": {
+    "nome": "Vale",
+    "ticker": "VALE3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Vale é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "ITUB4": {
+    "nome": "Itaú",
+    "ticker": "ITUB4",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Itaú é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "BBDC4": {
+    "nome": "Bradesco",
+    "ticker": "BBDC4",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Bradesco é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "ABEV3": {
+    "nome": "Ambev",
+    "ticker": "ABEV3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Ambev é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "WEGE3": {
+    "nome": "WEG",
+    "ticker": "WEGE3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "WEG é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "ITSA4": {
+    "nome": "Itaúsa",
+    "ticker": "ITSA4",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Itaúsa é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "BBAS3": {
+    "nome": "Banco do Brasil",
+    "ticker": "BBAS3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Banco do Brasil é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "VIVT3": {
+    "nome": "Telefônica",
+    "ticker": "VIVT3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Telefônica é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "SBSP3": {
+    "nome": "Sabesp",
+    "ticker": "SBSP3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Sabesp é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "SANB11": {
+    "nome": "Santander",
+    "ticker": "SANB11",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Santander é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "BBSE3": {
+    "nome": "BB Seguridade",
+    "ticker": "BBSE3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "BB Seguridade é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "B3SA3": {
+    "nome": "B3",
+    "ticker": "B3SA3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "B3 é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "TIMS3": {
+    "nome": "TIM",
+    "ticker": "TIMS3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "TIM é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "SUZB3": {
+    "nome": "Suzano",
+    "ticker": "SUZB3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Suzano é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "EQTL3": {
+    "nome": "Equatorial",
+    "ticker": "EQTL3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Equatorial é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "PRIO3": {
+    "nome": "Prio",
+    "ticker": "PRIO3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Prio é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "RENT3": {
+    "nome": "Localiza",
+    "ticker": "RENT3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Localiza é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "CMIG4": {
+    "nome": "Cemig",
+    "ticker": "CMIG4",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Cemig é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "PSSA3": {
+    "nome": "Porto Seguro",
+    "ticker": "PSSA3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Porto Seguro é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "UGPA3": {
+    "nome": "Ultrapar",
+    "ticker": "UGPA3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Ultrapar é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "RADL3": {
+    "nome": "Raia Drogasil",
+    "ticker": "RADL3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Raia Drogasil é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "TOTS3": {
+    "nome": "Totvs",
+    "ticker": "TOTS3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Totvs é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "HYPE3": {
+    "nome": "Hypera",
+    "ticker": "HYPE3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Hypera é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "LREN3": {
+    "nome": "Lojas Renner",
+    "ticker": "LREN3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Lojas Renner é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "MULT3": {
+    "nome": "Multiplan",
+    "ticker": "MULT3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Multiplan é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "HAPV3": {
+    "nome": "Hapvida",
+    "ticker": "HAPV3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Hapvida é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "COGN3": {
+    "nome": "Cogna",
+    "ticker": "COGN3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Cogna é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "CSAN3": {
+    "nome": "Cosan",
+    "ticker": "CSAN3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Cosan é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "CSNA3": {
+    "nome": "CSN",
+    "ticker": "CSNA3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "CSN é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "GGBR4": {
+    "nome": "Gerdau",
+    "ticker": "GGBR4",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Gerdau é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "BRKM5": {
+    "nome": "Braskem",
+    "ticker": "BRKM5",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Braskem é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "CCRO3": {
+    "nome": "CCR",
+    "ticker": "CCRO3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "CCR é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "CIEL3": {
+    "nome": "Cielo",
+    "ticker": "CIEL3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Cielo é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "EMBR3": {
+    "nome": "Embraer",
+    "ticker": "EMBR3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Embraer é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "EZTC3": {
+    "nome": "EZTEC",
+    "ticker": "EZTC3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "EZTEC é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "FLRY3": {
+    "nome": "Fleury",
+    "ticker": "FLRY3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Fleury é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "JBSS3": {
+    "nome": "JBS",
+    "ticker": "JBSS3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "JBS é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "KLBN11": {
+    "nome": "Klabin",
+    "ticker": "KLBN11",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Klabin é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "MGLU3": {
+    "nome": "Magazine Luiza",
+    "ticker": "MGLU3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Magazine Luiza é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "MRVE3": {
+    "nome": "MRV",
+    "ticker": "MRVE3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "MRV é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "NTCO3": {
+    "nome": "Natura",
+    "ticker": "NTCO3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Natura é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "PCAR3": {
+    "nome": "Pão de Açúcar",
+    "ticker": "PCAR3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Pão de Açúcar é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "RAIL3": {
+    "nome": "Rumo",
+    "ticker": "RAIL3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Rumo é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "TAEE11": {
+    "nome": "Taesa",
+    "ticker": "TAEE11",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Taesa é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "USIM5": {
+    "nome": "Usiminas",
+    "ticker": "USIM5",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Usiminas é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "VVAR3": {
+    "nome": "Via Varejo",
+    "ticker": "VVAR3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Via Varejo é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "YDUQ3": {
+    "nome": "YDUQS",
+    "ticker": "YDUQ3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "YDUQS é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "BRFS3": {
+    "nome": "BRF",
+    "ticker": "BRFS3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "BRF é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "DXCO3": {
+    "nome": "Dexco",
+    "ticker": "DXCO3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Dexco é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "IRBR3": {
+    "nome": "IRB Brasil",
+    "ticker": "IRBR3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "IRB Brasil é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "GOAU4": {
+    "nome": "Gerdau Metalúrgica",
+    "ticker": "GOAU4",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Gerdau Metalúrgica é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "IGTI11": {
+    "nome": "Iguatemi",
+    "ticker": "IGTI11",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Iguatemi é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "LCAM3": {
+    "nome": "Localiza",
+    "ticker": "LCAM3",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "Localiza é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "AAPL": {
+    "nome": "AAPL",
+    "ticker": "AAPL",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "AAPL é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "MSFT": {
+    "nome": "MSFT",
+    "ticker": "MSFT",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "MSFT é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "GOOGL": {
+    "nome": "GOOGL",
+    "ticker": "GOOGL",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "GOOGL é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "AMZN": {
+    "nome": "AMZN",
+    "ticker": "AMZN",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "AMZN é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "TSLA": {
+    "nome": "TSLA",
+    "ticker": "TSLA",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "TSLA é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "NVDA": {
+    "nome": "NVDA",
+    "ticker": "NVDA",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "NVDA é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "META": {
+    "nome": "META",
+    "ticker": "META",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "META é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "NFLX": {
+    "nome": "NFLX",
+    "ticker": "NFLX",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "NFLX é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "DIS": {
+    "nome": "DIS",
+    "ticker": "DIS",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "DIS é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "WMT": {
+    "nome": "WMT",
+    "ticker": "WMT",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "WMT é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "JPM": {
+    "nome": "JPM",
+    "ticker": "JPM",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "JPM é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "V": {
+    "nome": "V",
+    "ticker": "V",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "V é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "MA": {
+    "nome": "MA",
+    "ticker": "MA",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "MA é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "KO": {
+    "nome": "KO",
+    "ticker": "KO",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "KO é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "PEP": {
+    "nome": "PEP",
+    "ticker": "PEP",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "PEP é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "MCD": {
+    "nome": "MCD",
+    "ticker": "MCD",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "MCD é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "XOM": {
+    "nome": "XOM",
+    "ticker": "XOM",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "XOM é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "BAC": {
+    "nome": "BAC",
+    "ticker": "BAC",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "BAC é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "PG": {
+    "nome": "PG",
+    "ticker": "PG",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "PG é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "HD": {
+    "nome": "HD",
+    "ticker": "HD",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "HD é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "CSCO": {
+    "nome": "CSCO",
+    "ticker": "CSCO",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "CSCO é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "ORCL": {
+    "nome": "ORCL",
+    "ticker": "ORCL",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "ORCL é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "ADBE": {
+    "nome": "ADBE",
+    "ticker": "ADBE",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "ADBE é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "PFE": {
+    "nome": "PFE",
+    "ticker": "PFE",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "PFE é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "ABT": {
+    "nome": "ABT",
+    "ticker": "ABT",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "ABT é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "TMO": {
+    "nome": "TMO",
+    "ticker": "TMO",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "TMO é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "ACN": {
+    "nome": "ACN",
+    "ticker": "ACN",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "ACN é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "NKE": {
+    "nome": "NKE",
+    "ticker": "NKE",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "NKE é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "COST": {
+    "nome": "COST",
+    "ticker": "COST",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "COST é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "CRM": {
+    "nome": "CRM",
+    "ticker": "CRM",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "CRM é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "AMD": {
+    "nome": "AMD",
+    "ticker": "AMD",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "AMD é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "INTC": {
+    "nome": "INTC",
+    "ticker": "INTC",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "INTC é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "IBM": {
+    "nome": "IBM",
+    "ticker": "IBM",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "IBM é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "UBER": {
+    "nome": "UBER",
+    "ticker": "UBER",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "UBER é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "PYPL": {
+    "nome": "PYPL",
+    "ticker": "PYPL",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "PYPL é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "SNAP": {
+    "nome": "SNAP",
+    "ticker": "SNAP",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "SNAP é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "SPOT": {
+    "nome": "SPOT",
+    "ticker": "SPOT",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "SPOT é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "SQ": {
+    "nome": "SQ",
+    "ticker": "SQ",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "SQ é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  },
+  "SHOP": {
+    "nome": "SHOP",
+    "ticker": "SHOP",
+    "fundacao": "N/A",
+    "fundadores": "N/A",
+    "sede": "N/A",
+    "historia": "SHOP é uma empresa listada na bolsa de valores.",
+    "missao": "Informações não disponíveis.",
+    "visao": "Informações não disponíveis.",
+    "valores": [
+      "Informações não disponíveis"
+    ],
+    "equipe": {
+      "CEO": "N/A",
+      "Executivos": []
+    }
+  }
+}

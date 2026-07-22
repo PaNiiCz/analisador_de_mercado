@@ -1,0 +1,164 @@
+[
+  {
+    "ticker": "AAPL",
+    "nome": "Apple Inc.",
+    "data": "21/07/2026 02:49",
+    "preco": 326.59
+  },
+  {
+    "ticker": "AMZN",
+    "nome": "Amazon.com, Inc.",
+    "data": "21/07/2026 02:49",
+    "preco": 249.99
+  },
+  {
+    "ticker": "AAPL",
+    "nome": "Apple Inc.",
+    "data": "21/07/2026 02:49",
+    "preco": 326.59
+  },
+  {
+    "ticker": "MSFT",
+    "nome": "Microsoft Corporation",
+    "data": "21/07/2026 02:49",
+    "preco": 402.29
+  },
+  {
+    "ticker": "GOOGL",
+    "nome": "Alphabet Inc.",
+    "data": "21/07/2026 02:49",
+    "preco": 351.99
+  },
+  {
+    "ticker": "META",
+    "nome": "Meta Platforms, Inc.",
+    "data": "21/07/2026 02:49",
+    "preco": 645.85
+  },
+  {
+    "ticker": "NVDA",
+    "nome": "NVIDIA Corporation",
+    "data": "21/07/2026 02:50",
+    "preco": 203.28
+  },
+  {
+    "ticker": "NFLX",
+    "nome": "Netflix, Inc.",
+    "data": "21/07/2026 02:50",
+    "preco": 67.6
+  },
+  {
+    "ticker": "ABEV3",
+    "nome": "ABEV3",
+    "data": "21/07/2026 02:50",
+    "preco": 0
+  },
+  {
+    "ticker": "ITUB4",
+    "nome": "ITUB4",
+    "data": "21/07/2026 02:50",
+    "preco": 0
+  },
+  {
+    "ticker": "DIS",
+    "nome": "The Walt Disney Company",
+    "data": "21/07/2026 03:08",
+    "preco": 96.41
+  },
+  {
+    "ticker": "AAPL",
+    "nome": "Apple Inc.",
+    "data": "21/07/2026 03:09",
+    "preco": 326.59
+  },
+  {
+    "ticker": "MSFT",
+    "nome": "Microsoft Corporation",
+    "data": "21/07/2026 03:49",
+    "preco": 402.29
+  },
+  {
+    "ticker": "NVDA",
+    "nome": "NVIDIA Corporation",
+    "data": "21/07/2026 03:53",
+    "preco": 203.28
+  },
+  {
+    "ticker": "GOOGL",
+    "nome": "Alphabet Inc.",
+    "data": "21/07/2026 04:03",
+    "preco": 351.99
+  },
+  {
+    "ticker": "WMT",
+    "nome": "Walmart Inc.",
+    "data": "21/07/2026 04:18",
+    "preco": 112.2
+  },
+  {
+    "ticker": "WMT",
+    "nome": "Walmart Inc.",
+    "data": "21/07/2026 04:18",
+    "preco": 112.2
+  },
+  {
+    "ticker": "ASML",
+    "nome": "ASML Holding N.V.",
+    "data": "21/07/2026 04:40",
+    "preco": 1739.02
+  },
+  {
+    "ticker": "ABT",
+    "nome": "Abbott Laboratories",
+    "data": "21/07/2026 04:43",
+    "preco": 101.66
+  },
+  {
+    "ticker": "ABT",
+    "nome": "Abbott Laboratories",
+    "data": "21/07/2026 04:47",
+    "preco": 101.66
+  },
+  {
+    "ticker": "ABT",
+    "nome": "Abbott Laboratories",
+    "data": "21/07/2026 04:49",
+    "preco": 101.66
+  },
+  {
+    "ticker": "ACN",
+    "nome": "Accenture plc",
+    "data": "21/07/2026 04:52",
+    "preco": 144.73
+  },
+  {
+    "ticker": "ABT",
+    "nome": "Abbott Laboratories",
+    "data": "21/07/2026 04:55",
+    "preco": 101.66
+  },
+  {
+    "ticker": "ITSA4",
+    "nome": "ITSA4",
+    "data": "21/07/2026 23:43",
+    "preco": 0
+  },
+  {
+    "ticker": "RENT3",
+    "nome": "RENT3",
+    "data": "21/07/2026 23:43",
+    "preco": 0
+  },
+  {
+    "ticker": "ABT",
+    "nome": "Abbott Laboratories",
+    "data": "21/07/2026 23:48",
+    "preco": 99.67
+  },
+  {
+    "ticker": "ACN",
+    "nome": "Accenture plc",
+    "data": "21/07/2026 23:55",
+    "preco": 140.86
+  }
+]

@@ -1,0 +1,8 @@
+yfinance
+pandas
+dash
+plotly
+dash-bootstrap-components
+python-dotenv
+schedule
+openpyxl
