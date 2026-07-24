@@ -160,4 +160,4 @@ Projeto em desenvolvimento pessoal, com foco em estudo de análise de dados fina
 
 ## 👤 Autor
 
-Desenvolvido por [seu nome aqui].
+Desenvolvido por [Rhuan].
